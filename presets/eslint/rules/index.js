@@ -20,7 +20,16 @@ export const configs = {
 	},
 };
 
-export const withStyles = () => [
+/**
+ * Formatting rules powered by `@stylistic/eslint-plugin`.
+ *
+ * @param {object} [overrides]
+ * @param {Parameters<typeof stylistic.configs.customize>[0]} [overrides.customize]
+ *   Options merged over the defaults passed to `stylistic.configs.customize()`.
+ * @param {Record<string, unknown>} [overrides.rules]
+ *   Rule configurations merged over the preset's own rules (and therefore over anything set by `customize`).
+ */
+export const withStyles = ({ customize = {}, rules = {} } = {}) => [
 	stylistic.configs['disable-legacy'],
 	stylistic.configs.customize({
 		indent: 'tab',
@@ -31,6 +40,7 @@ export const withStyles = () => [
 		quoteProps: 'always',
 		arrowParens: true,
 		braceStyle: '1tbs',
+		...customize,
 	}),
 	{
 		rules: {
@@ -45,6 +55,7 @@ export const withStyles = () => [
 				ignoreRegExpLiterals: true,
 			}],
 			'@stylistic/quote-props': ['error', 'consistent-as-needed'],
+			...rules,
 		},
 	},
 ];

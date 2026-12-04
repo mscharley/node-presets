@@ -32,6 +32,17 @@ export default [
 ];
 ```
 
+### Overriding styles
+
+`withStyles()` accepts an optional object to override the defaults. `customize` is merged over the options given to `@stylistic/eslint-plugin`'s `customize()`, and `rules` is merged over the individual rules set by this preset.
+
+```js
+...withStyles({
+    customize: { indent: 2, quotes: 'double' },
+    rules: { '@stylistic/max-len': ['error', { code: 100 }] },
+}),
+```
+
 ### Notes on Prettier
 
 If using Prettier to format files other than TypeScript and JavaScript files then you should ignore all TS/JS files to prevent ESLint and Prettier from fighting with each other.
