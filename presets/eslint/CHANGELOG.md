@@ -1,5 +1,11 @@
 # Change Log - @mscharley/eslint-config
 
+## 4.3.0
+
+### Minor Changes
+
+- 43d19e6: `withStyles()` now accepts `customize` and `rules` options to override the default formatting configuration.
+
 ## 4.2.23
 
 ### Patch Changes
