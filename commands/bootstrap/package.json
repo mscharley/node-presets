@@ -32,9 +32,9 @@
 	},
 	"homepage": "https://github.com/mscharley/node-presets#readme",
 	"devDependencies": {
-		"@babel/core": "7.29.16",
-		"@babel/preset-env": "7.29.14",
-		"@babel/preset-typescript": "7.29.16",
+		"@babel/core": "7.29.17",
+		"@babel/preset-env": "7.29.17",
+		"@babel/preset-typescript": "7.29.17",
 		"@mscharley/eslint-config": "workspace:*",
 		"@mscharley/prettier-config": "workspace:*",
 		"@types/jest": "30.0.0",
