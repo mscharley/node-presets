@@ -9,7 +9,7 @@ concurrency: ${{ github.workflow }}-${{ github.ref }}
 
 jobs:
   release:
-    uses: mscharley/.github/.github/workflows/changesets.yml@9fb7fe360942ee0c7c0838dbb9abe53a2b07535c # main
+    uses: mscharley/.github/.github/workflows/changesets.yml@ffcb5ed2b61e9762afcb9c34542a7936b6bd5ca8 # main
     with:
       node-version-file: .tool-versions
     permissions:
